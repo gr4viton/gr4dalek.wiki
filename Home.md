@@ -1,6 +1,11 @@
 ```python
 assert isinstance(gr4Dalek, multipurpose_robot)
-dalek = [python@raspberry_pi] + [micropython@stm32f4] + [mecanum_drive@3d_printed_chasis]
+dalek = {
+   raspberry_pi: python3,
+   stm32f4: micropython, 
+   chasis: 3d_printed,
+   drive: mecanum_wheels,
+}
 ```
 
 # Description
