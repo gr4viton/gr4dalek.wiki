@@ -1,4 +1,7 @@
-gr4Dalek robot = [python@raspberry pi] + [micropython@stm32f4] + [mecanum drive@3d printed chasis]
+```python
+assert isinstance(gr4Dalek, multipurpose_robot)
+dalek = [python@raspberry_pi] + [micropython@stm32f4] + [mecanum_drive@3d_printed_chasis]
+```
 
 # Description
 
