@@ -13,9 +13,12 @@ be in the folder with `Pipfile`
 # Dependencies
 
 ## OpenCV with python3 bindings
-- you can compile opencv (can take some time)
-  - [this tutor is good](https://www.life2coding.com/install-opencv-3-4-0-python-3-raspberry-pi-3/)
 
+### compile
+you can compile opencv (can take some time)
+- [this tutor is good](https://www.life2coding.com/install-opencv-3-4-0-python-3-raspberry-pi-3/)
+
+### use the compiled library
 - compilation creates `cv2.so` library which is to be used with the python
   - you have to link the library into your `pve` 
      - [step12](https://www.life2coding.com/install-opencv-3-4-0-python-3-raspberry-pi-3/#step-12)
@@ -42,7 +45,12 @@ echo "creating symbolic link of $lib_path in $venv_lib_path"
 ln -s $lib_path $venv_lib_path
  
 ```
-
 will not work if the `cv2.so` is named like this 
 - refer to the [step9](https://www.life2coding.com/install-opencv-3-4-0-python-3-raspberry-pi-3/#step-9) 
 - look for `cv2*.so` in `/usr/local/lib` 
+
+### try out
+```python
+import cv2
+```
+if you have numpy import error - you should first install the requirements into your `pve` - using pipenv or whatever
