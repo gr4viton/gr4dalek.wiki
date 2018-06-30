@@ -60,15 +60,32 @@ Multi-purpose Mecanum wheeled robot
             - future I2C / SPI
     - image processing
         - [x] OpenCV3.x @ Python3
+        - usage:
+           - 3d reconstruction
+           - obstacle avoidance
+           - motion detection
+           - 2D tag localisation and parsing
+              - line following
+              - barcode scanning
+              - OCR
+           - deep learning
+               - object detection
+               - face detection
+               - emotion detection (from face)
+               
     - voice synthetizer
         - [ ] android synthetizer
     - voice control
         - [ ] jasper 
     - sdr (software defined radio)
         - [ ] via usb dvb-t reciever hack (hackaday)
-    - tft lcd display 
+    - display on tft lcd 
         - [ ] display statistics
-        - [ ] display robots pretty face        
+        - [ ] display robots pretty face      
+    - multidisciplinary
+        - translator
+           - from spoken to voice synthesis
+           - from OCR to voice synthesis
 
 # body
 - modeled in Blender
