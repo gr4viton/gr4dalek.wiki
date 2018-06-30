@@ -72,6 +72,7 @@ Multi-purpose Mecanum wheeled robot
                - object detection
                - face detection
                - emotion detection (from face)
+               - gesture detection
                
     - voice synthetizer
         - [ ] android synthetizer
