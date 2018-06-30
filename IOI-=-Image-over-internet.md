@@ -38,7 +38,7 @@ share via
 + you can do whatever you want with your stream
 ```
 
-# concrete - share video over LAN
+# actual video over LAN implementations
 
 ## `mjpeg-streamer.input_file.so` + `raspistill`
 The first solution i found is to use [`mjpeg_streamer`](mjpeg_streamer) and `raspistill`.
