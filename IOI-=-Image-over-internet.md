@@ -120,7 +120,12 @@ i found in some discussion snippet for loading camera image and using flask for 
 
 it looks alot like the previous solution from `Ruchir` but without the saving jpeg as file part
 
-this is available in the examples
+I got this functional - the `cv2.VideoStream` is loading data continuously 
+and flask is displaying them.
+
+Maybe, i will create example out of this - though idk maybe i will have general solution for usbcam / raspicam soon..
+
+Before that - the [function webcam flask stream is in this branch](https://github.com/gr4viton/gr4dalek/tree/dd/create-example-flask-webcam)
 
 ## `flask` + `opencv` + `picamera`
 
