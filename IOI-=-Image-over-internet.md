@@ -120,6 +120,8 @@ i found in some discussion snippet for loading camera image and using flask for 
 
 it looks alot like the previous solution from `Ruchir` but without the saving jpeg as file part
 
+this is available in the examples
+
 ## `flask` + `opencv` + `picamera`
 
 now it is getting interesting
@@ -129,6 +131,14 @@ now it is getting interesting
 + opencv
 + raspicam over picamera
 ```
-- [ ] have to find out how
- 
+
+- well there is [this nice picamera documentation](
+http://picamera.readthedocs.io/en/release-1.12/recipes2.html) with almost all possible solutions for `picamera`
+  - brilliant, read it through 
+  - the code examples can use a few comments, though if you read them thoroughly it is understandable
+     - start at [Rapid capture and processing](http://picamera.readthedocs.io/en/release-1.12/recipes2.html#rapid-capture-and-processing)
+     - read all the way to [Rapid capture and streaming](http://picamera.readthedocs.io/en/release-1.12/recipes2.html#rapid-capture-and-streaming)
+     - you will now everything
+
+- now to implement it...
 
