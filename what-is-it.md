@@ -17,15 +17,15 @@ Multi-purpose Mecanum wheeled robot
 
 - Raspberry Pi (3) programmed in Python3
     - cam port
-        - [ ] Raspi Camera v2.1 with wide fish-eye lens
-            - ebay lens is cheap 
-            - changed the lens myself
+        - [x] Raspi Camera v2.1 
+            - [with cheap wide fish-eye lens from ebay (changed myself)](Wide-fish-eye-lens-for-raspberry-pi-camera-module)
     - touch port
         - not gonna be used
     - usb
         - [x] wireless gamepad
             - with 2 sticks for movement control
-        - [ ] webcam (idk about 3 of them to get more info about surroundings)
+        - [x] webcam  
+             - idk about 3 of them to get more info about surroundings
         - [ ] external audiocard (for microphone as rpi does not support audio input)
         - [ ] dvb-t reciever 
             - fm scanning and stuff
