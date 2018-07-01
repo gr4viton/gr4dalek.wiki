@@ -98,8 +98,11 @@ mjpg_streamer -o "output_http.so -w ./www" -i "input_raspicam.so -x 1280 -y 720 
 (not tested) imho you cannot change the opencv filter dynamically cause it is probably loaded when you run the mjpeg-command 
 
 ## `flask` + `opencv` + `picamera` + jpeg file
-like you can use opencv and save it to jpeg file than to display it via flask
-like this guy [Ruchir Sharma](https://www.hackster.io/ruchir1674/video-streaming-on-flask-server-using-rpi-ef3d75)
+- use opencv
+- save it to jpeg file 
+- to display it via flask
+- like this guy [Ruchir Sharma](https://www.hackster.io/ruchir1674/video-streaming-on-flask-server-using-rpi-ef3d75)
+  - though he is lying he is not using `picamera` just opencv stream (not compatible with opencv)
 ```diff
 - you really do not want to write the file!
 ```
