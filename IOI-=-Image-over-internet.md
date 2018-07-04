@@ -1,5 +1,7 @@
 = camera image and video sharing over LAN internet
 
+# `api_call['selection']`
+
 camera
 - [x] Usb webcam 
 - [x] Raspberry pi camera module (rpcm)
@@ -69,6 +71,8 @@ just create your program in whatever (python / C) and using opencv (or whatever)
 + computer vision magic
 + possible python
 ```
+
+- [do it](#api-call-selection)
 
 ## `mjpeg_streamer.input_raspicam.so`
 read the image directly from the raspicamera without writing to the filesystem
